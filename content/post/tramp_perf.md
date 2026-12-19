@@ -5,6 +5,9 @@ date = 2025-06-18
 draft = false
 +++
 
+### ⚠️ Update 12/19/2026 ⚠️
+> just use [tramp-rpc](https://github.com/ArthurHeymans/emacs-tramp-rpc). It fixes all the issues I try to work around below, and is **much** faster than stock TRAMP. I have been activley working on contributing to it, and expect it to only get better. Original post is prevesed below.
+
 I recently changed jobs and found myself in a position where I would need to do a lot of work on remote machines. Since I am Emacs user, the most common way to do this is using [TRAMP (Transparent Remote access, Multiple Protcol)](https://www.gnu.org/software/tramp/). TRAMP is an Emacs package that let's you treat a remote host like a local system, similar to [VSCode Remote Development Extension](https://code.visualstudio.com/docs/remote/remote-overview). I had used TRAMP before and it tended to be slow. Since I would be using it all day now I figured I should take some time to make it faster.
 
 
